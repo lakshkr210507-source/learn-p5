@@ -7,7 +7,7 @@
 
 > [!warning]
 >
-> This app is still in development (no stable v1 release yet), behaviour and the
+> This app is still in development (no stable v1 release yet); behaviour and the
 > UI presentation may change and/or break.
 
 ## Friendly mobile app for learning p5.js
@@ -33,13 +33,13 @@ for the [Processing Foundation](https://processingfoundation.org).
 
 > [!note]
 >
-> Only Android builds are available at the moment, iOS 🍎 support is planned and
+> Only Android builds are available at the moment; iOS 🍎 support is planned and
 > coming soon.
 
 Grab a release build from the
 [GitHub releases page](https://github.com/prjctimg/learn-p5/releases/latest).
 
-Google Playstore and F-Droid releases are under review and coming soon.
+Google Play Store and F-Droid releases are under review and coming soon.
 
 > [!warning]
 >
@@ -52,7 +52,7 @@ Google Playstore and F-Droid releases are under review and coming soon.
 ## Code of Conduct
 
 Open source works because people from all walks of life contribute their
-perspectives to it, this project believes that we can build around this empathy
+perspectives to it. this project believes that we can build around this empathy
 and mutual respect.
 
 This project uses the

@@ -6,7 +6,7 @@
 - [x] **Node LTS:** Updated workflows to Node 26 and refreshed local-dev docs (`.github/workflows/*`, `CONTRIBUTING.md`).
 - [x] **Grimoire:** Added `Grimoire.toml` wrapping common project commands.
 - [x] **CONTRIBUTING:** Added terse local development/setup guide (`CONTRIBUTING.md`).
-- [x] **CI cleanup/fixes:** Fixed failed Update GitHub Actions run cause (`workflows: write`), removed redundant workflow steps/retries, removed `what-changed` workflow, and closed related issues.
+- [x] **CI cleanup/fixes:** Fixed failed Update GitHub Actions run caused by missing `workflows: write` permission, removed redundant workflow steps/retries, removed `what-changed` workflow, and closed related issues.
 - [x] **Lint:** Fixed all ESLint errors/warnings; `npm run lint` is clean.
 - [x] **CI quality gate:** Added lint to `npm run check`; CI runs check.
 - [x] **AAB artifact:** Release workflow now builds/uploads release AAB in addition to split APKs (signing/Play upload still pending).
@@ -19,7 +19,7 @@
 
 - [ ] **Fix fdroiddata build (CI failing):** Pipeline `3097520194` (`com.prjctimg.learnp5`, `0dc885887`) fails in `fdroid build` and `tools check scripts`.
   - [ ] **`fdroid build`:** `npx expo prebuild --platform android --clean` completes, but F-Droid scanner removes `android/gradle/wrapper/gradle-wrapper.jar`; build then fails with `./gradlew: No such file or directory`. Fix by using F-Droid’s Gradle/gradlew-fdroid approach or restoring an accepted wrapper, and verify APK output path.
-  - [ ] **`tools check scripts`:** fails at `make-summary-translatable.py` (no clear stdout error in tail; inspect `codequality.json` artifact or run script locally in fdroiddata) and resolve.
+  - [ ] **`tools check scripts`:** Fails at `make-summary-translatable.py` (no clear stdout error in tail; inspect `codequality.json` artifact or run script locally in fdroiddata) and resolve.
   - [ ] Re-run fdroiddata CI until all jobs pass, including `check apk`.
 - [ ] **fdroiddata MR:** Open MR from `prjctimg/fdroiddata:com.prjctimg.learnp5` to fdroiddata after CI passes. Confirm commit hash, Node install/checksum, output path, scanner exclusions, and categories.
 - [ ] **Verify F-Droid buildability locally/container:** Validate with fdroidserver (`fdroid readmeta`, `fdroid rewritemeta`, `fdroid lint`, `fdroid checkupdates --allow-dirty`, `fdroid build -v -l com.prjctimg.learnp5`). Resolve Node/toolchain/scanner issues.
